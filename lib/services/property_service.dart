@@ -93,4 +93,29 @@ class PropertyService {
     final doc = await _firestore.collection('jv').doc(id).get();
     return doc.exists ? JVProperty.fromFirestore(doc) : null;
   }
+  
+  // Fetch approved plots
+  Stream<List<Plot>> getApprovedPlots() {
+    return _firestore
+        .collection('plots')
+        .where('isApproved', isEqualTo: true)
+        .snapshots()
+        .map(
+          (snapshot) =>
+              snapshot.docs.map((doc) => Plot.fromFirestore(doc)).toList(),
+        );
+  }
+
+  // Fetch approved JV properties
+  Stream<List<JVProperty>> getApprovedJVProperties() {
+    return _firestore
+        .collection('jv')
+        .where('isApproved', isEqualTo: true)
+        .snapshots()
+        .map(
+          (snapshot) => snapshot.docs
+              .map((doc) => JVProperty.fromFirestore(doc))
+              .toList(),
+        );
+  }
 }

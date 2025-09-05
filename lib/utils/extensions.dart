@@ -10,9 +10,6 @@ extension StringExtensions on String {
     if (isEmpty) {
       return this;
     }
-    return replaceAll(
-      RegExp(r'\s+'),
-      ' ',
-    ).split(' ').map((word) => word.toCapitalized()).join(' ');
+    return replaceAll(RegExp(r'\s+'), ' ').split(' ').map((word) => word.toCapitalized()).join(' ');
   }
 }

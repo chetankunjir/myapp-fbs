@@ -178,7 +178,7 @@ class PropertyGuruApp extends StatelessWidget {
           textStyle: GoogleFonts.poppins(fontSize: 16, fontWeight: FontWeight.w600),
         ),
       ),
-      cardTheme: CardTheme(
+      cardTheme: CardThemeData( // Changed CardTheme to CardThemeData
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
         elevation: 4,
         shadowColor: Colors.grey.withAlpha(50),
@@ -222,7 +222,7 @@ class PropertyGuruApp extends StatelessWidget {
           textStyle: GoogleFonts.poppins(fontSize: 16, fontWeight: FontWeight.w600),
         ),
       ),
-      cardTheme: CardTheme(
+      cardTheme: CardThemeData( // Changed CardTheme to CardThemeData
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
         elevation: 4,
         shadowColor: Colors.black.withAlpha(100),

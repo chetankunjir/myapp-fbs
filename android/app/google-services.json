@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "235300247810",
+    "project_id": "chetankunjir-my-project-d369c",
+    "storage_bucket": "chetankunjir-my-project-d369c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:235300247810:android:b0ab66ceb4907e74168a1b",
+        "android_client_info": {
+          "package_name": "com.example.propertyguru_new"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA0ZnZ8Jg5mIx63YfONe8GlID4wsp6ZgfM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

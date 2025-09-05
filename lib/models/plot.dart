@@ -38,6 +38,8 @@ class Plot {
   final String status; // e.g., 'draft', 'pending_approval', 'approved'
   final DateTime createdAt;
   final DateTime updatedAt;
+  final String projectName;
+  final double totalPlotPrice;
 
   Plot({
     required this.id,
@@ -60,6 +62,8 @@ class Plot {
     required this.status,
     required this.createdAt,
     required this.updatedAt,
+    required this.projectName,
+    required this.totalPlotPrice,
   });
 
   factory Plot.fromFirestore(DocumentSnapshot doc) {
@@ -103,6 +107,8 @@ class Plot {
       status: data['status'] ?? 'draft',
       createdAt: (data['createdAt'] as Timestamp).toDate(),
       updatedAt: (data['updatedAt'] as Timestamp).toDate(),
+      projectName: data['projectName'] ?? '',
+      totalPlotPrice: (data['totalPlotPrice'] as num? ?? 0).toDouble(),
     );
   }
 
@@ -127,6 +133,8 @@ class Plot {
       'status': status,
       'createdAt': Timestamp.fromDate(createdAt),
       'updatedAt': Timestamp.fromDate(updatedAt),
+      'projectName': projectName,
+      'totalPlotPrice': totalPlotPrice,
     };
   }
 }
